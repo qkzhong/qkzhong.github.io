@@ -17,7 +17,7 @@ publishDate: "2017-01-01T00:00:00Z"
 publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Historical Social Research (revise and resubmit)"
+publication: "*Historical Social Research* (In Press)"
 publication_short: ""
 
 abstract: "We develop an agent-based model to study the co-evolution of wealth inequality, biased perceptions of wealth, and their influence on wealth taxation and redistribution. The model integrates random multiplicative wealth dynamics, flat taxation with partial redistribution, and homophily-driven rewiring of social ties."
@@ -28,9 +28,11 @@ summary: ""
 tags: []
 featured: false
 
+doi: "10.5281/zenodo.21645475"
+
 # - name: ""
 #   url: ""
-url_pdf: ""
+url_pdf: "https://zenodo.org/records/21645475"
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 
